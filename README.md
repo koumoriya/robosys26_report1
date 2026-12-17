@@ -11,9 +11,9 @@
 以下のコマンドでリポジトリを取得する。
 
 ```bash
-git clone https://github.com/koumoriya/robosys26_report1.git
-cd robosys26_report1
-chmod +x unitconv test.bash
+$ git clone https://github.com/koumoriya/robosys26_report1.git
+$ cd robosys26_report1
+$ chmod +x unitconv test.bash
 ```
 
 Python 3.10以上が必要である。
@@ -24,7 +24,7 @@ Python 3.10以上が必要である。
 標準入力から数値、変換前単位、変換後単位を入力する。
 
 ```bash
-echo "120 mm cm" | ./unitconv
+$ echo "120 mm cm" | ./unitconv
 12.0
 ```
 
@@ -50,28 +50,28 @@ echo "120 mm cm" | ./unitconv
 120 mmをcmに変換する。
 
 ```bash
-echo "120 mm cm" | ./unitconv
+$ echo "120 mm cm" | ./unitconv
 12.0
 ```
 
 2.5 mをmmに変換する。
 
 ```bash
-echo "2.5 m mm" | ./unitconv
+$ echo "2.5 m mm" | ./unitconv
 2500.0
 ```
 
 1 inchをmmに変換する。
 
 ```bash
-echo "1 inch mm" | ./unitconv
+$ echo "1 inch mm" | ./unitconv
 25.4
 ```
 
 1 kgをgに変換する。
 
 ```bash
-echo "1 kg g" | ./unitconv
+$ echo "1 kg g" | ./unitconv
 1000.0
 ```
 
@@ -89,7 +89,7 @@ echo "1 kg g" | ./unitconv
 以下のコマンドでテストを実行できる。
 
 ```bash
-./test.bash
+$ ./test.bash
 ```
 
 GitHub Actionsを利用し、push時に複数のPythonバージョンで自動テストを行う。
